@@ -78,21 +78,32 @@ music-search-tg-bot/
    cd music-search-tg-bot
    ```
 
-3. **Install dependencies:**
+3. **Activate virtual environment:**
+   For Mac
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   ```
+   For Win
+   ```shell
+   python -m venv .venv
+   .venv/Scripts/activate
+   ```
+4. **Install dependencies:**
 
    ```bash
    pip install -r requirements.txt
    ```
 
-4. **Create a `.env` file** in the project root:
+5. **Create a `.env` file** in the project root:
 
-   ```
-   BOT_TOKEN=your_telegram_bot_token
+   ``` shell
+   touch .env && echo "BOT_TOKEN=<your_telegram_bot_token>" > .env
    ```
 
    Get a token from [@BotFather](https://t.me/BotFather) on Telegram.
 
-5. **Run the bot** from the project root, so the package imports resolve:
+6. **Run the bot** from the project root, so the package imports resolve:
 
    ```bash
    python telegrambot.py
